@@ -1,0 +1,34 @@
+2025-08-31 11:44:22,733 [INFO] Бот запущен и готов к работе.
+2025-08-31 11:44:43,541 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/wBaiYSuqOY8?si=IxANYgVVHROshcgq
+2025-08-31 11:44:43,542 [INFO] Начинаем скачивание видео: https://youtu.be/wBaiYSuqOY8?si=IxANYgVVHROshcgq для чата 1555849568
+2025-08-31 11:44:50,100 [INFO] Видео скачано: downloads\wBaiYSuqOY8.mp4
+2025-08-31 11:45:05,313 [WARNING] Ошибка при скачивании (попытка 1/5): ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 11:45:13,910 [INFO] Видео скачано: downloads\wBaiYSuqOY8.mp4
+2025-08-31 11:45:33,274 [INFO] Файл удалён: downloads\wBaiYSuqOY8.mp4
+2025-08-31 11:48:33,417 [INFO] Бот запущен и готов к работе.
+2025-08-31 11:49:11,477 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/x2cYTg2PGS0?si=bPMgoyLNru78M65n
+2025-08-31 11:49:11,885 [INFO] Начинаем скачивание видео: https://youtu.be/x2cYTg2PGS0?si=bPMgoyLNru78M65n для чата 1555849568
+2025-08-31 11:49:21,140 [INFO] Видео скачано: downloads\x2cYTg2PGS0.mp4
+2025-08-31 11:49:24,505 [INFO] Файл удалён: downloads\x2cYTg2PGS0.mp4
+2025-08-31 11:50:55,599 [INFO] Бот запущен и готов к работе.
+2025-08-31 11:51:13,161 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/ZPeopb4rsXY?si=Ve_iGE6TH_lUQllr
+2025-08-31 11:51:36,973 [WARNING] Ошибка при скачивании: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 11:52:36,424 [INFO] Бот запущен и готов к работе.
+2025-08-31 11:52:47,011 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/x2cYTg2PGS0?si=bPMgoyLNru78M65n
+2025-08-31 11:53:16,725 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/x2cYTg2PGS0?si=bPMgoyLNru78M65n
+2025-08-31 11:53:39,840 [WARNING] Ошибка при скачивании: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 11:53:42,307 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/ZPeopb4rsXY?si=Ve_iGE6TH_lUQllr
+2025-08-31 11:54:03,394 [WARNING] Ошибка при скачивании: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 11:54:42,347 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/daxdVO9DvlM?si=tHr3HF8u3azX85uJ
+2025-08-31 11:56:04,071 [INFO] Получена ссылка от пользователя 1847253210: https://youtu.be/YZddDdYi7h4?si=sdp_qMC_7yAlLSNi
+2025-08-31 11:57:00,010 [WARNING] Ошибка при скачивании: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot7854361152:AAEC4KqxsFcXrVXTNy2XzexY38QsellVH0o/sendVideo?chat_id=1847253210&caption=%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A+MILLION+JAMOASI+2025+4K%0A%D0%94%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%3A+168+%D0%BC%D0%B8%D0%BD+18+%D1%81%D0%B5%D0%BA (Caused by SSLError(SSLWantWriteError(3, 'The operation did not complete (write) (_ssl.c:2427)')))
+2025-08-31 12:00:09,116 [INFO] Получена ссылка от пользователя 1847253210: https://youtu.be/T9xTJt0lfcQ?si=NPo52Eo4z68A4PNG
+2025-08-31 12:02:42,880 [WARNING] Ошибка при скачивании: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot7854361152:AAEC4KqxsFcXrVXTNy2XzexY38QsellVH0o/sendVideo?chat_id=1847253210&caption=%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A+GAC+S7+-+%D0%9B%D0%B0%D0%BA%D1%88%D0%B5%D1%80%D0%B8+%D0%B7%D0%B0+30.000%24%0A%D0%94%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%3A+28+%D0%BC%D0%B8%D0%BD+39+%D1%81%D0%B5%D0%BA (Caused by SSLError(SSLWantWriteError(3, 'The operation did not complete (write) (_ssl.c:2427)')))
+2025-08-31 12:02:43,021 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/9Xxi3vAEFI4?si=UtmwoPXE74BeZW0W
+2025-08-31 12:04:16,108 [WARNING] Ошибка при скачивании: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 12:08:37,207 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/zPFEGN0cfrQ?si=o6BoyXPLqbn5OiPV
+2025-08-31 12:09:42,361 [WARNING] Ошибка при скачивании: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 12:23:45,095 [INFO] Получена ссылка от пользователя 1555849568: https://youtu.be/zPFEGN0cfrQ?si=o6BoyXPLqbn5OiPV
+2025-08-31 12:24:06,469 [WARNING] Ошибка при скачивании: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2025-08-31 12:25:42,941 [INFO] Бот запущен ✅
+2025-08-31 12:26:23,286 [ERROR] Ошибка при скачивании видео: ('Connection aborted.', TimeoutError('The write operation timed out'))
